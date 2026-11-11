@@ -67,7 +67,7 @@ export function OverviewTerminal() {
                       </>
                     }
                   >
-                    5x faster and 10x cheaper
+                    5x faster and 7x cheaper
                   </SpecTip>
                   {`\n\nyou design the agent,\nwe run it reliably at `}
                   <SpecTip tip="run thousands of concurrent sessions, fully serverless">
